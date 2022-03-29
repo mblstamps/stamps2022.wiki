@@ -75,7 +75,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 
 ---
 
-> **THIS IS A VERY ROUGH, IN-PROGRESS DRAFT. EVEN LISTED TIMES AND ACTIVITIES MAY CHANGE**
+**CURRENTLY UNDER DEVELOPMENT – ANYTHING CAN CHANGE**
 
 ---
 
