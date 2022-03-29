@@ -81,7 +81,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 
 > "Open Lab" periods are times to practice something we've covered, work on your own things, talk with other folks, ask specific questions about data you may have, etc. Basically anything you'd like to do with the time 🙂 
 
-
+<!--
 #### <a name="21"></a> Thursday, 21 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
@@ -193,3 +193,5 @@ You will need to bring a laptop to actively participate in this course. Please s
   * Todd covered this last time 
 * Overview of amplicon and metagenomics sequencing
   * Mike covered this last time
+
+-->
