@@ -34,10 +34,6 @@ You will need to bring a laptop to actively participate in this course. Please s
 
 ---
 
-**[Link to cloud instance info](--)**
-
----
-
 ## Workshop Instructors and Lecturers
 * [Mihai Pop](http://mpop.umiacs.io/), University of Maryland  
 * Tracy Teal, Rstudio
@@ -57,12 +53,11 @@ You will need to bring a laptop to actively participate in this course. Please s
 
 ## Information
 
-<!--
-
 ### Code of Conduct and Accessibility
 - We operate under a [Code of Conduct](code-of-conduct), and [expect](expectations) cooperation from everyone involved in any capacity to help ensure a professional and positive learning environment.
 - If you have any accessibility needs or need designated time or space for nursing, contact Tracy Teal or MBL's Equal Employment Opportunity Coordinator Carol Hamel <chamel@mbl.edu>.
 
+<!--
 ### Course Communications and Notes
 
 * Slack
@@ -70,115 +65,131 @@ You will need to bring a laptop to actively participate in this course. Please s
 * Relevant papers: 
 * Additional resources
 * Course presentations
+-->
 
 ## Schedule
 
-> All activities are in Loeb G70 unless otherwise noted. All times in EDT (UTC-4).
-
-#### <a name="22"></a> Monday, 22 July
-| **Time**       | **Activity**        |
-|:-------------:|:-------------:|
-| 7 pm | **Opening Reception** <br>(in Meigs Room on second floor of the Swope building)  |  
-
-#### <a name="23"></a> Tuesday, 23 July
-| **Time**       | **Activity**        |
-|:-------------:|:-------------:|
-| 9 am – 12 pm | **[Orientation: Metagenomics approaches, course structure](https://github.com/mblstamps/stamps2019/blob/master/STAMPS2019_overview_Pop.pdf)**<br>(Mihai Pop)  |  
-| 12 – 2 pm | Lunch  |  
-| 2 – 5 pm | **[Unix](https://astrobiomike.github.io/stamps2019/unix-crash-course) and [R introductions](https://datacarpentry.org/R-ecology-lesson/)**<br>(Mike Lee/Tracy Teal)  |  
-| 5 – 7 pm | Dinner  |  
-| 7 – 8 pm | dplyr in R (Tracy)  |
-| 8 – 10 pm | **Open lab** <br>[Unix](https://astrobiomike.github.io/stamps2019/unix-crash-course) and [R](https://datacarpentry.org/R-ecology-lesson/)<br>[Phyloseq and friends :)](http://web.stanford.edu/class/bios221/stamps/SH.html)  |  
-
-#### <a name="24"></a> Wednesday, 24 July
-| **Time**       | **Activity**        |
-|:-------------:|:-------------:|
-| 9 am – 12 pm | [Data visualization in R](https://datacarpentry.org/R-ecology-lesson/04-visualization-ggplot2.html) and [workflows](https://docs.google.com/presentation/d/1SKVFs37X7SB6KXC3tOiXb_CYOilbcUem/edit#slide=id.p1) (Tracy Teal)<br>[Titus Brown On Workflows](https://ndownloader.figshare.com/files/16526090) |  
-| 12 – 2 pm | Lunch  |  
-| 2 – 5 pm | [**Statistics Bootcamp**](https://github.com/statdivlab/stamps2019/blob/master/statistics/statistics-lecture-2019-no-jokes.pdf) <br>([Amy Willis](http://statisticaldiversitylab.com/)) |  
-| 5 – 7 pm | Dinner  |  
-| 7 – 10 pm | **Open lab**<br>[Phyloseq and friends :)](http://web.stanford.edu/class/bios221/stamps/SH.html)  |  
-
-#### <a name="25"></a> Thursday, 25 July
-| **Time**       | **Activity**        |
-|:-------------:|:-------------:|
-| 9 am – 12 pm | **[Concept of OTUs and DADA2](https://github.com/mblstamps/stamps2019/blob/master/dada2/README.md)**<br>(Ben Callahan)  |  
-| 12 – 2 pm | Lunch  |  
-| 2 – 5 pm | **[Heterogeneous data structures and phyloseq](http://web.stanford.edu/class/bios221/stamps/SH.html)**<br>(Susan Holmes)<br>[Heterogeneous data slides](https://github.com/mblstamps/stamps2019/raw/master/phyloseq/STAMPS_heterogeneity.pdf)<br>`download.file("http://web.stanford.edu/class/bios221/stamps/Phyloseq_Lab.Rmd", "Phyloseq_Lab.Rmd")`  |  
-| 5 – 7 pm | Dinner  | 
-| 7 – 8 pm | **Using positive and negative controls**<br>(Ben Callahan)  |
-| 8 – 10 pm | **Open lab**  |  
-
-
-#### <a name="26"></a> Friday, 26 July
-| **Time**       | **Activity**        |
-|:-------------:|:-------------:|
-| 9 am – 12 pm | **Metagenomic assembly**<br> (Titus Brown/Adina Howe)<br>[Trimming](https://github.com/mblstamps/stamps2019/blob/master/assembly/trimming.md#metagenome-quality-trimming)<br>[Assembly](https://github.com/mblstamps/stamps2019/blob/master/assembly/megahit.rst#run-the-megahit-assembler)  |  
-| 12 – 2 pm | Lunch  |  
-| 2 – 5 pm | [**Taxonomic annotation and phylogenetics**](http://tandy.cs.illinois.edu/stamps-warnow-2019-v2.pdf) and [**PASTA**](https://github.com/mblstamps/stamps2019/blob/master/tipp/warnow-msa-methods.pdf)<br>(Tandy Warnow/Mike Nute)<br>[tutorial link](https://github.com/MGNute/stamps-tutorial) |  
-| 5 – 6:30 pm | Dinner  |  
-| 6:30 – 7:30 pm | **Lecture – From field to figures**<br>(Adina Howe) - **Speck Auditorium** |  
-| 7:30 pm - .. | Game night in the courtyard outside Loeb |
-| 8 – 9 pm | [MBL Friday Night Lecture](https://www.mbl.edu/calendar/?trumbaEmbed=view%3Devent%26eventid%3D13274503) _The Future of Ocean Conservation_ Ayana Elizabeth Johnson, New York University; Ocean Collectiv |
-| 9 - 10 pm | **Open lab** |
-
-#### <a name="27"></a> Saturday, 27 July
-| **Time**       | **Activity**        |
-|:-------------:|:-------------:|
-| All day | Free day  |  
-
-#### <a name="28"></a> Sunday, 28 July
-| **Time**       | **Activity**        |
-|:-------------:|:-------------:|
-| 9 am – 12 pm | **Network analysis**<br>(Christian Müller)<br>[Lecture slides 1](https://www.dropbox.com/s/vr3gqvw6z9chfgi/STAMPS_Network_1_2019.pdf?dl=0)<br>[Lecture slides 2](https://www.dropbox.com/s/0iluv7diurknc1p/STAMPS_Network_2_2019.pdf?dl=0)<br>[Lecture slides 3](https://www.dropbox.com/s/v1lfju3sosktnxw/STAMPS_Network_3_2019.pdf?dl=0)<br>[Tutorial](https://github.com/mblstamps/stamps2019/wiki/network-tutorial) |
-| 12 – 2 pm | Lunch  |  
-| 2 – 5 pm | **[Estimating abundance and diversity](https://github.com/statdivlab/stamps2019/tree/master/estimation)**<br>(Amy Willis)  |  
-| 5 – 7 pm | Dinner  |  
-| 7 – 8 pm | **[Working with remote computers (ssh)](https://github.com/mblstamps/stamps2019/wiki/ssh-and-more)**  |  
-| 8 – 10 pm | **Open Lab** |
-
-
-#### <a name="29"></a> Monday, 29 July
-| **Time**       | **Activity**        |
-|:-------------:|:-------------:|
-| 9 am – 12 pm | **[Exploratory statistics (index of links)](http://web.stanford.edu/class/bios221/stamps/SH.html)**<br>[Multivariate slides pdf](http://web.stanford.edu/class/bios221/stamps/MultivariateAnalysis.pdf)<br>(Susan Holmes)  |  
-| 12 – 2 pm | Lunch  |  
-| 2 – 5 pm | **QIIME 2**<br>(Evan Bolyen) <br> [Slides](https://docs.google.com/presentation/d/1cYNI0_N39WuRLEOZq-zJW9P2l4x_4nlYXyGHxQckwt0/edit?usp=sharing) <br> [Tutorial start](https://gist.github.com/ebolyen/ea43dbb162150cebfd33de7d3a57b1fa) |  
-| 5 – 6 pm | Reception - Meigs Room  |  
-| 6 – 8 pm | **Evening Reception Dinner - Meigs Room ** |  
-
-
-#### <a name="30"></a> Tuesday, 30 July
-| **Time**       | **Activity**        |
-|:-------------:|:-------------:|
-| 9 am – 12 pm | [**Metagenomics workflows/Bringing it all together**](https://github.com/mblstamps/stamps2019/blob/master/atlas/atlas-pipeline.md) (Taylor) <br> **[Assembly graph visualization and assembly variants lecture (PDF)](https://github.com/mblstamps/stamps2019/blob/master/treangen/metagenomescope_lecture.pdf)** (Todd) <br>  **[MetagenomeScope tutorial](https://gitlab.com/treangen/stamps2019/blob/master/README.md#part1)**  |  
-| 12 – 2 pm | Lunch  |  
-| 2 – 5 pm |[Reference-guided metagenomic assembly lecture (PDF)](https://github.com/mblstamps/stamps2019/blob/master/treangen/metacompass_lecture.pdf) (Todd) <br> [MetaCompass tutorial](https://gitlab.com/treangen/stamps2019/blob/master/README.md#part2) <br> [Strain-level analyses lecture (PDF)](https://github.com/mblstamps/stamps2019/blob/master/treangen/parsnp_lecture.pdf) <br> [ParSNP tutorial](https://gitlab.com/treangen/stamps2019/blob/master/README.md#part3) |  
-| 5 – 7 pm | Dinner  |  
-| 7 – 8 pm | **Panel** (Professional development) |  
-| 8 – 10 pm | **Open Lab**<br>Optional discussion/overview of [amplicon/marker-gene sequencing and metagenomics in microbial ecology](https://astrobiomike.github.io/misc/amplicon_and_metagen) |
-
-
-#### <a name="31"></a> Wednesday, 31 July
-| **Time**       | **Activity**        |
-|:-------------:|:-------------:|
-| 9 am – 12 pm | **[Functional analysis](https://cloud.bromberglab.org/index.php/s/6Qd9ayeNAgEjEAr)**<br>(Yana Bromberg)  |  
-| 12 – 2 pm | Lunch  |  
-| 2 – 3 pm | **[Microbial community multi'omics](https://gitlab.com/mblstamps/stamps2019/blob/master/biobakery/stamps01_intro-hmp2_07-30-19.pdf)** (Curtis Huttenhower)  |  
-| 3 – 3:15 pm | Break  |  
-| 3:15 – 4 pm | **[bioBakery overview](https://gitlab.com/mblstamps/stamps2019/blob/master/biobakery/stamps02_biobakery_07-30-19.pdf)** (Curtis Huttenhower)  |  
-| 4 – 5 pm | **Lecture** (Rob Knight (remote))  |  
-| 5 – 7 pm | Dinner  |  
-| 7 – 10 pm | **bioBakery labs** ([StrainPhlAn](https://github.com/mblstamps/stamps2019/blob/master/biobakery/stamps03_strains_07-30-19.pdf), [HUMAnN2](https://github.com/mblstamps/stamps2019/blob/master/biobakery/stamps04_humann_07-30-19.pdf), [MaAsLin2](https://github.com/mblstamps/stamps2019/blob/master/biobakery/stamps05_maaslin_07-30-19.pdf): Curtis Huttenhower)  |  
-
-
-#### <a name="1"></a> Thursday, 1 August
-| **Time**       | **Activity**        |
-|:-------------:|:-------------:|
-| 9 am – 12 pm | **Presentation/Lecture** |  
-| 12 pm | **Lunch and departure** |  
-
--->
 <!--
-link to page for storing IP addresses: https://hackmd.io/@astrobiomike/stamps2019
+> All activities are in XXX (the "Candlestick room") unless otherwise noted. All times in EDT (UTC-4).
 -->
+
+---
+
+> **THIS IS A VERY ROUGH, IN-PROGRESS DRAFT. EVEN LISTED TIMES AND ACTIVITIES MAY CHANGE**
+
+---
+
+> "Open Lab" periods are times to practice something we've covered, work on your own things, talk with other folks, ask specific questions about data you may have, etc. Basically anything you'd like to do with the time 🙂 
+
+
+#### <a name="21"></a> Thursday, 21 July
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+| All day | **Arrival day!**  |  
+
+#### <a name="22"></a> Friday, 22 July
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+| TBD | Orientation <br> (Mihai Pop)  |  
+| TBD | Sequencing and sequence quality (long vs short, paired-end merging for amplicon) <br> (Mihai Pop/Ben Callahan) |
+| 12 – 2 pm | Lunch  |  
+| 2 – 5 pm | Accessing our cloud computers and a [Unix Crash Course](https://astrobiomike.github.io/unix/unix-intro) <br> (Mike Lee)  |  
+| 5 – 7 pm | Dinner  |  
+| TBD | Making sure people are set up for the course (cloud/Unix/installation) <br> **Note:** If we want a dedicated, separate time for this, it should probably be before the Unix Crash Course.  |
+| TBD | How to give a lightning talk <br> (Tracy Teal) |
+| TBD | Attendee lightning talks |
+
+#### <a name="23"></a> Saturday, 23 July
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+| TBD | OTUs/DADA2 <br> (Ben Callahan) |  
+| 12 – 2 pm | Lunch  |  
+| TBD | Qiime / mothur <br> (we have no Evan :() <br> **Note:** Since we are short a day, we probably don't need to cover multiple amplicon processing approaches, and can drop mothur. |  
+| 5 – 7 pm | Dinner  |  
+| TBD | Attendee lightning talks |
+| TBD | Open Lab |
+
+#### <a name="24"></a> Sunday, 24 July
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+| All day | Free day!  |  
+
+
+#### <a name="25"></a> Monday, 25 July
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+| TBD | Introduction to R <br> (Tracy Teal) |
+| TBD | Statistics Bootcamp <br> (Amy Willis) |
+| 12 – 2 pm | Lunch  |  
+| TBD | Diversity, ordination, association, differential abundance <br> (?) |  
+| TBD | Meta-analyses <br> (?) |  
+| TBD | Attendee lightning talks |
+| TBD | Amplicon guided capstone or Open Lab <br> (TAs) | 
+
+
+#### <a name="26"></a> Tuesday, 26 July
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+| TBD | Metagenomic sequencing and sequencing quality <br> (Titus Brown / Todd Treangan) |
+| TBD | Assembly-free analysis (minhashing, etc.) <br> (Titus Brown) | 
+| TBD | Assembly and binning <br> (Titus Brown / Todd Treangan / Mihai student)
+| 12 – 2 pm | Lunch |  
+| TBD | Functional annotation <br> (Yana?) <br> **Note:** Do we mean this to be specifically of assembled data? |  
+| TBD | Taxonomy and annotation profiling <br> (?) | 
+| 5 – 7 pm | Dinner  |  
+| TBD | Lecture 1 <br> (?) |
+
+
+#### <a name="27"></a> Wednesday, 27 July
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+| TBD | Introduction to Phylogenetics and Phylogenomics <br> (Mike Lee; ~20 minutes) |  
+| TBD | GToTree and tree visualization with iToL <br> (Mike Lee; ~60 minutes) |  
+| TBD | Strain-level analysis <br> (Todd Treangan?) |
+| 12 – 2 pm | Lunch  |  
+| TBD | Statistics with metagenomic data <br> (?) <br> **Note:** Mike votes Amy :) |  
+| TBD | TBD |
+| 5 – 7 pm | Dinner  |  
+| TBD | Lecture 2 <br> (?) |
+
+
+#### <a name="28"></a> Thursday, 28 July
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+| TBD | Workflows <br> (Titus Brown) |  
+| TBD | Experimental Design <br> (Mihai Pop) |  
+| 12 – 2 pm | Lunch  |  
+| TBD | Metagenomics capstone or Open Lab <br> (TAs) |  
+| 5 – 7 pm | Dinner  |  
+| TBD | Lecture 3 <br> (?) |
+
+
+#### <a name="29"></a> Friday, 29 July
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+| TBD |  |  
+| TBD |  |  
+| 12 – 2 pm | Lunch  |  
+| TBD |  |  
+| TBD |  |  
+| 5 – 7 pm | Dinner  |  
+| TBD | Lecture 4 <br> (?) |
+
+
+#### <a name="30"></a> Saturday, 30 July
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+| All day | Departure day :( |
+| 9 am - 12 pm | Project presentations |
+
+
+**More ideas (not sure if lecture or interactive)**  
+* Taxonomic and functional profiling
+  * Not sure if we mean this to be exclusively assembly-based or read-based too. 
+  * Not sure who would do it
+* Assembly graph visualization and assembly variants lecture
+  * Todd covered this last time
+* Reference-guided metagenomic assembly lecture
+  * Todd covered this last time 
+* Overview of amplicon and metagenomics sequencing
+  * Mike covered this last time
