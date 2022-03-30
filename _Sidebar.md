@@ -6,4 +6,4 @@
   * [**Learners**](expectations#expectations-of-event-learners)
   * [**Instructors/TAs**](expectations#expectations-of-instructors-and-tas)
   * [**Organizers**](expectations#expectations-of-workshop-organizers)
-* [**Installation help**](installation-help)
+* [**Installation help**](pre-workshop-installation-help)
