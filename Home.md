@@ -81,6 +81,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 |:-------------:|:-------------:|
 | All day | **Arrival day!**  |  
 
+
 #### <a name="22"></a> Friday, 22 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
@@ -88,7 +89,8 @@ You will need to bring a laptop to actively participate in this course. Please s
 | 12 – 2 pm | Lunch  |  
 | 2 – 5 pm | Accessing our cloud computers and a [Unix Crash Course](https://astrobiomike.github.io/unix/unix-intro) <br> (Mike Lee)  |  
 | 5 – 7 pm | Dinner  |  
-| 7 - 10 pm | Making sure people are set up for the course (cloud/Unix/installation) <br> Cloud/sequencing exercises (TAs) <br> How to give a lightning talk <br> (Tracy Teal) |
+| 7 - 10 pm | Making sure folks are set up for the course (cloud/Unix/installation) <br> Cloud/sequencing exercises (TAs) <br> How to give a lightning talk <br> (Tracy Teal) |
+
 
 #### <a name="23"></a> Saturday, 23 July
 | **Time**       | **Activity**        |
@@ -97,7 +99,8 @@ You will need to bring a laptop to actively participate in this course. Please s
 | 12 – 2 pm | Lunch  |  
 | 2 - 5 pm | Statistics Bootcamp <br> (Amy Willis) <br> Diversity, ordination, association, differential abundance <br> (Amy Willis) |
 | 5 – 7 pm | Dinner  |  
-| 7 - 10 pm | Open Lab |
+| 7 - 10 pm | Attendee lightning talks <br> Open lab |
+
 
 #### <a name="24"></a> Sunday, 24 July
 | **Time**       | **Activity**        |
@@ -106,78 +109,57 @@ You will need to bring a laptop to actively participate in this course. Please s
 | 12 – 2 pm | Lunch  |  
 | 2 - 5 pm | Long-read amplicon, positive and negative controls, decontam <br> (Ben Callahan) |
 | 5 – 7 pm | Dinner  |  
-| 7 - 10 pm | Attendee lightning talks <br> Open lab|
-
-<!--
-| **Time**       | **Activity**        |
-|:-------------:|:-------------:|
-| All day | Free day!  |  
+| 7 - 10 pm | Attendee lightning talks <br> Open lab |
 
 
 #### <a name="25"></a> Monday, 25 July
-| **Time**       | **Activity**        |
-|:-------------:|:-------------:|
-| TBD | Introduction to R <br> (Tracy Teal) |
-| TBD | Statistics Bootcamp <br> (Amy Willis) |
+| **Time**       | **Activity**        |  
+|:-------------:|:-------------:|  
+| 9 am - 12 pm | Metagenomic sequencing and sequencing quality <br> (Titus Brown / Todd Treangan) |  
 | 12 – 2 pm | Lunch  |  
-| TBD | Diversity, ordination, association, differential abundance <br> (?) |  
-| TBD | Meta-analyses <br> (?) |  
-| TBD | Attendee lightning talks |
-| TBD | Amplicon guided capstone or Open Lab <br> (TAs) | 
+| 2 - 5 pm | Assembly and binning <br> (Titus Brown / Todd Treangan) <br> Taxonomy and annotation <br> (Titus Brown / Todd Treangan / Mihai Pop |  
+| 5 – 7 pm | Dinner  |  
+| 7 - 10 pm | Attendee lightning talks <br> Open lab|  
 
 
 #### <a name="26"></a> Tuesday, 26 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| TBD | Metagenomic sequencing and sequencing quality <br> (Titus Brown / Todd Treangan) |
-| TBD | Assembly-free analysis (minhashing, etc.) <br> (Titus Brown) | 
-| TBD | Assembly and binning <br> (Titus Brown / Todd Treangan / Mihai student)
-| 12 – 2 pm | Lunch |  
-| TBD | Functional annotation <br> (Yana?) <br> **Note:** Do we mean this to be specifically of assembled data? |  
-| TBD | Taxonomy and annotation profiling <br> (?) | 
-| 5 – 7 pm | Dinner  |  
-| TBD | Lecture 1 <br> (?) |
+| All day | Free day!  |  
 
 
 #### <a name="27"></a> Wednesday, 27 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| TBD | Introduction to Phylogenetics and Phylogenomics <br> (Mike Lee; ~20 minutes) |  
-| TBD | GToTree and tree visualization with iToL <br> (Mike Lee; ~60 minutes) |  
-| TBD | Strain-level analysis <br> (Todd Treangan?) |
-| 12 – 2 pm | Lunch  |  
-| TBD | Statistics with metagenomic data <br> (?) <br> **Note:** Mike votes Amy :) |  
-| TBD | TBD |
+| 9 am - 12 pm | Assembly-free analysis (minhashing, etc.) <br> (Titus Brown) | 
+| 12 – 2 pm | Lunch |  
+| 2 - 5 pm | Functional annotation <br> (Mike Lee / Taylor Reiter) |  
 | 5 – 7 pm | Dinner  |  
-| TBD | Lecture 2 <br> (?) |
+| 7 - 10 pm | Attendee lightning talks <br> Open lab |  
 
 
 #### <a name="28"></a> Thursday, 28 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| TBD | Workflows <br> (Titus Brown) |  
-| TBD | Experimental Design <br> (Mihai Pop) |  
+| 9 am - 12 pm | Strain-level analysis <br> (Todd Treangan / Titus Brown) |  
 | 12 – 2 pm | Lunch  |  
-| TBD | Metagenomics capstone or Open Lab <br> (TAs) |  
+| 2 - 5 pm | Statistics with metagenomic data <br> (Amy Willis) |  
 | 5 – 7 pm | Dinner  |  
-| TBD | Lecture 3 <br> (?) |
+| 7 - 10 pm | Curtis Huttenhower |  
 
 
 #### <a name="29"></a> Friday, 29 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| TBD |  |  
-| TBD |  |  
+| 9 am - 12 pm | Overview of phylogenetics and phylogenomics / GToTree <br> (Mike Lee) <br> Experimental design <br> (Mihai Pop) |  
 | 12 – 2 pm | Lunch  |  
-| TBD |  |  
-| TBD |  |  
+| 2 - 5 pm | Wrap-up / summary |  
 | 5 – 7 pm | Dinner  |  
-| TBD | Lecture 4 <br> (?) |
+| 7 - 10 pm | Graduation |  
 
 
 #### <a name="30"></a> Saturday, 30 July
-| **Time**       | **Activity**        |
-|:-------------:|:-------------:|
-| All day | Departure day :( |
-| 9 am - 12 pm | Project presentations |
--->
+| **Time**       | **Activity**        |  
+|:-------------:|:-------------:|  
+| All day | Departure day! |  
+| 9 am - 12 pm | Open lab / say goodbye :( |  
