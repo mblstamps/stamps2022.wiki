@@ -95,7 +95,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 #### <a name="23"></a> Saturday, 23 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9 am - 12 pm | Introduction to R <br> (Tracy Teal) <br> ggplot/dpyr/phyloseq |
+| 9 am - 12 pm | Introduction to R <br> (Tracy Teal) <br> ggplot/dplyr/phyloseq |
 | 12 – 2 pm | Lunch  |  
 | 2 - 5 pm | Statistics Bootcamp <br> (Amy Willis) <br> Diversity, ordination, association, differential abundance <br> (Amy Willis) |
 | 5 – 7 pm | Dinner  |  
