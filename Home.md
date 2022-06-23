@@ -73,15 +73,9 @@ You will need to bring a laptop to actively participate in this course. Please s
 > All activities are in XXX (the "Candlestick room") unless otherwise noted. All times in EDT (UTC-4).
 -->
 
----
-
-**CURRENTLY UNDER DEVELOPMENT – ANYTHING CAN CHANGE**
-
----
-
 > "Open Lab" periods are times to practice something we've covered, work on your own things, talk with other folks, ask specific questions about data you may have, etc. Basically anything you'd like to do with the time 🙂 
 
-<!--
+
 #### <a name="21"></a> Thursday, 21 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
@@ -90,26 +84,31 @@ You will need to bring a laptop to actively participate in this course. Please s
 #### <a name="22"></a> Friday, 22 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| TBD | Orientation <br> (Mihai Pop)  |  
-| TBD | Sequencing and sequence quality (long vs short, paired-end merging for amplicon) <br> (Mihai Pop/Ben Callahan) |
+| 9 am – 12 pm | Orientation/Introductions <br> (Mihai Pop) <br> Sequencing and sequence quality (long vs short, paired-end merging for amplicon) <br> (Mihai Pop/Ben Callahan) |  
 | 12 – 2 pm | Lunch  |  
 | 2 – 5 pm | Accessing our cloud computers and a [Unix Crash Course](https://astrobiomike.github.io/unix/unix-intro) <br> (Mike Lee)  |  
 | 5 – 7 pm | Dinner  |  
-| TBD | Making sure people are set up for the course (cloud/Unix/installation) <br> **Note:** If we want a dedicated, separate time for this, it should probably be before the Unix Crash Course.  |
-| TBD | How to give a lightning talk <br> (Tracy Teal) |
-| TBD | Attendee lightning talks |
+| 7 - 10 pm | Making sure people are set up for the course (cloud/Unix/installation) <br> Cloud/sequencing exercises (TAs) <br> How to give a lightning talk <br> (Tracy Teal) |
 
 #### <a name="23"></a> Saturday, 23 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| TBD | OTUs/DADA2 <br> (Ben Callahan) |  
+| 9 am - 12 pm | Introduction to R <br> (Tracy Teal) <br> ggplot/dpyr/phyloseq |
 | 12 – 2 pm | Lunch  |  
-| TBD | Qiime / mothur <br> (we have no Evan :() <br> **Note:** Since we are short a day, we probably don't need to cover multiple amplicon processing approaches, and can drop mothur. |  
+| 2 - 5 pm | Statistics Bootcamp <br> (Amy Willis) <br> Diversity, ordination, association, differential abundance <br> (Amy Willis) |
 | 5 – 7 pm | Dinner  |  
-| TBD | Attendee lightning talks |
-| TBD | Open Lab |
+| 7 - 10 pm | Open Lab |
 
 #### <a name="24"></a> Sunday, 24 July
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+| 9 am - 12 pm | OTUs/DADA2 <br> (Ben Callahan) |  
+| 12 – 2 pm | Lunch  |  
+| 2 - 5 pm | Long-read amplicon, positive and negative controls, decontam <br> (Ben Callahan) |
+| 5 – 7 pm | Dinner  |  
+| 7 - 10 pm | Attendee lightning talks <br> Open lab|
+
+<!--
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
 | All day | Free day!  |  
@@ -181,17 +180,4 @@ You will need to bring a laptop to actively participate in this course. Please s
 |:-------------:|:-------------:|
 | All day | Departure day :( |
 | 9 am - 12 pm | Project presentations |
-
-
-**More ideas (not sure if lecture or interactive)**  
-* Taxonomic and functional profiling
-  * Not sure if we mean this to be exclusively assembly-based or read-based too. 
-  * Not sure who would do it
-* Assembly graph visualization and assembly variants lecture
-  * Todd covered this last time
-* Reference-guided metagenomic assembly lecture
-  * Todd covered this last time 
-* Overview of amplicon and metagenomics sequencing
-  * Mike covered this last time
-
 -->
