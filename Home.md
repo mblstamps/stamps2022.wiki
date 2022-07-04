@@ -155,7 +155,8 @@ You will need to bring a laptop to actively participate in this course. Please s
 | 12 – 2 pm | Lunch  |  
 | 2 - 5 pm | Wrap-up / summary |  
 | 5 – 7 pm | Dinner  |  
-| 7 - 10 pm | Graduation |  
+| 8 - 9 pm | Friday Evening Lecture: Carrie Harwood "50 Years of Microbial Diversity: What a Ride!"
+| 9 - 10 pm | Graduation |  
 
 
 #### <a name="30"></a> Saturday, 30 July
