@@ -87,17 +87,19 @@ You will need to bring a laptop to actively participate in this course. Please s
 |:-------------:|:-------------:|
 | 9 am – 12 pm | Orientation/Introductions <br> (Mihai Pop) <br> Sequencing and sequence quality (long vs short, paired-end merging for amplicon) <br> (Mihai Pop/Ben Callahan) |  
 | 12 – 2 pm | Lunch  |  
-| 2 – 5 pm | Accessing our cloud computers and a [Unix Crash Course](https://astrobiomike.github.io/unix/unix-intro) <br> (Mike Lee)  |  
+| 2 – 4 pm | Accessing our cloud computers and a [Unix Crash Course](https://astrobiomike.github.io/unix/unix-intro) <br> (Mike Lee)  |  
+| 4 - 5 pm | Getting started with R <br> (Tracy Teal) |
 | 5 – 7 pm | Dinner  |  
-| 7 - 10 pm | Making sure folks are set up for the course (cloud/Unix/installation) <br> Cloud/sequencing exercises (TAs) <br> How to give a lightning talk <br> (Tracy Teal) |
+| 7 - 10 pm | Making sure folks are set up for the course (cloud/Unix/R installation) <br> Cloud/sequencing exercises (TAs) <br> How to give a lightning talk <br> (Tracy Teal) |
 
 
 #### <a name="23"></a> Saturday, 23 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9 am - 12 pm | Introduction to R <br> (Tracy Teal) <br> ggplot/dplyr/phyloseq |
+| 9 am - 10 am | Continuing getting started with R <br> (Tracy Teal) |
+| 10am - 12 pm | OTUs/DADA2 <br> (Ben Callahan) | 
 | 12 – 2 pm | Lunch  |  
-| 2 - 5 pm | Statistics Bootcamp <br> (Amy Willis) <br> Diversity, ordination, association, differential abundance <br> (Amy Willis) |
+| 2 - 5 pm |  Long-read amplicon, positive and negative controls, decontam <br> (Ben Callahan) |
 | 5 – 7 pm | Dinner  |  
 | 7 - 10 pm | Attendee lightning talks <br> Open lab |
 
@@ -105,9 +107,9 @@ You will need to bring a laptop to actively participate in this course. Please s
 #### <a name="24"></a> Sunday, 24 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9 am - 12 pm | OTUs/DADA2 <br> (Ben Callahan) |  
+| 9 am - 12 pm | Statistics Bootcamp <br> (Amy Willis) |
 | 12 – 2 pm | Lunch  |  
-| 2 - 5 pm | Long-read amplicon, positive and negative controls, decontam <br> (Ben Callahan) |
+| 2 - 5 pm | Diversity, ordination, association, differential abundance <br> (Amy Willis) |
 | 5 – 7 pm | Dinner  |  
 | 7 - 10 pm | Attendee lightning talks <br> Open lab |
 
