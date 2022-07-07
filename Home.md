@@ -9,7 +9,7 @@ This page is the central hub for all things STAMPS 2022 🙂 ([#stamps2022](http
 
 If you are participating in the course in any way, please review our [Code of Conduct](code-of-conduct), and visit our [Expectations](expectations) page. 
 
-For any help on the MBL campus, you can dial 0 from any of the campus phones and they'll direct you to the resource you need. A campus accessibility map, shuttle schedule, hours for facilities and more is available through the [MBL App](https://www.mbl.edu/connect-to-the-mbl/).
+For any help on the MBL campus, you can dial 0 from any of the campus phones and they'll direct you to the resource you need. A campus accessibility map, shuttle schedule, hours for facilities and more is available through the MBL App which is available for [Apple](https://apps.apple.com/us/app/mbl-mobile/id1110899103) and [Android](https://play.google.com/store/apps/details?id=edu.mbl.m) devices.
 
 Emergency phone numbers: 911; x7911 (from MBL phones); 508-289-7217 (security); x7217 (security from MBL phones) 
 
