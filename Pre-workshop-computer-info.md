@@ -1,4 +1,4 @@
-Our course consists of a series of lectures and computer labs.  You will need to bring a laptop computer for the labs.  We will be using these laptops to run programs such as R and access cloud computing resources.
+> Our course consists of a series of lectures and computer labs.  You will need to bring a laptop computer for the labs.  We will be using these laptops to access cloud-computing resources, so no specific program or environment installations are required for your personal computer. We will be using a lot of R/RStudio and a Unix-like command-line environment, if these are things you'd like to have set up on your own computer, there are some instructions below that might be helpful, and we can try to help on open lab nights if wanted, but again, not required for the course :slightly_smiling_face:
 
 ## Computer Requirements
  
@@ -8,17 +8,19 @@ You are welcome to bring whatever laptop you are used to using (Mac OS, Windows,
  
 2.  Your power cords should be compatible with US electrical outlets (or bring an appropriate adapter).
  
-3.  You must know the administrative password or otherwise have rights to install new software.  If you have no choice except to bring a locked machine on which you cannot install new software, please talk to course directors in advance to be sure that the minimum software is preinstalled on the laptop.
 
-4.  Before you arrive, you should try to make sure you have a Unix-like command-line environment available. Additionally, though we will have cloud-computing resources available, you may want to install R and RStudio on your local computer. There is some installation help below if needed, and we can always try to help with things at the course if you run into any trouble :)
+## MBL Wifi
 
+When you check in at the Swope Building you will be issued an MBL ID card that will provide access to the cafeteria and buildings after-hours; please keep it with you.  This card has the code you will need to register your laptop with the MBL-REGISTER wireless network.  Instructions for registering will be available when you check in.  You will need to use the MBL-REGISTER network (not the MBLGuest network) for most aspects of the workshop, so please make sure you can establish the connection. 
 
-## Installation
+---
+
+## Some installation info if wanted (not necessary for course)
 
 ### A Unix-like command-line terminal
 If you are bringing a Mac or Linux computer to work on, these already have the required command-line environment. If you are bringing a Windows computer, you will need to set up a Unix-like command-line environment. 
 
-* If the operating system is Windows 10 or later, it includes a way to run a Unix-like command-line environment. You can follow the helpful steps outlined [here](https://www.howtogeek.com/249966/how-to-install-and-use-the-linux-bash-shell-on-windows-10/) to get set up.
+* If the operating system is Windows 10 or later, it includes a way to run a Unix-like command-line environment. You can find installation instructions for that [here](https://docs.microsoft.com/en-us/windows/wsl/install) to get set up.
 
 * If the operating system is an earlier version, you can set up a command-line working environment relatively easily through [Git for Windows](https://gitforwindows.org/) by following these steps.  
   * Download the "Git-2.35.1.2-64-bit.exe" file from the Git for Windows [download page](https://github.com/git-for-windows/git/releases/tag/v2.35.1.windows.2) (scroll down a little bit to "Assets")  
@@ -42,7 +44,3 @@ Linux – https://cran.r-project.org/bin/linux/
 Rstudio is an interface for R that not only makes everything you will do in R easier and more organized, but it’s also invaluable for reproducibility of your analyses as it makes it second-nature to generate and save log files (R scripts) of everything you’re doing.
 
 Download and install the appropriate version of RStudio for your system from here: https://www.rstudio.com/products/rstudio/download/#download
-
-## MBL Wifi
-
-When you check in at the Swope Building you will be issued an MBL ID card that will provide access to the cafeteria and buildings after-hours; please keep it with you.  This card has the code you will need to register your laptop with the MBL-REGISTER wireless network.  Instructions for registering will be available when you check in.  You will need to use the MBL-REGISTER network (not the MBLGuest network) for most aspects of the workshop, so please make sure you can establish the connection. 
