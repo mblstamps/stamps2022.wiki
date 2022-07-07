@@ -80,6 +80,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
 | All day | **Arrival day!**  |  
+| 7 - 9 pm | Evening welcome reception |
 
 
 #### <a name="22"></a> Friday, 22 July
