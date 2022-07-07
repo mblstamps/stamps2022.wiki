@@ -16,7 +16,7 @@ Emergency phone numbers: 911; x7911 (from MBL phones); 508-289-7217 (security); 
 
 ## Before the course
 
-You will need to bring a laptop to actively participate in this course. Please see [here](installation-help) for information on computer requirements, help installing software needed for the course, and how to get onto the MBL wifi network. 
+You will need to bring a laptop to actively participate in this course. Please see [here](pre-workshop-installation-help) for information on computer requirements and how to get onto the MBL wifi network. 
 
 ## Schedule links for STAMPS 2022
 
