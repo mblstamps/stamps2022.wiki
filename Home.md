@@ -118,11 +118,12 @@ You will need to bring a laptop to actively participate in this course. Please s
 #### <a name="25"></a> Monday, 25 July
 | **Time**       | **Activity**        |  
 |:-------------:|:-------------:|  
-| 9 am - 12 pm | Metagenomic sequencing and sequencing quality <br> (Titus Brown / Todd Treangan) |  
+| 9 am - 12 pm | Metagenomic sequencing and sequencing quality <br> (Todd Treangan) |  
 | 12 – 2 pm | Lunch  |  
-| 2 - 5 pm | Assembly and binning <br> (Titus Brown / Todd Treangan) <br> Taxonomy and annotation <br> (Titus Brown / Todd Treangan / Mihai Pop |  
+| 2 - 4 pm | Assembly and binning <br> (Taylor Reiter) |
+| 4 - 5 pm | Annotation <br> (Mihai Pop) |  
 | 5 – 7 pm | Dinner  |  
-| 7 - 10 pm | Attendee lightning talks <br> Open lab|  
+| 7 - 10 pm | Attendee lightning talks <br> Open lab |  
 
 
 #### <a name="26"></a> Tuesday, 26 July
@@ -132,9 +133,9 @@ You will need to bring a laptop to actively participate in this course. Please s
 
 
 #### <a name="27"></a> Wednesday, 27 July
-| **Time**       | **Activity**        |
-|:-------------:|:-------------:|
-| 9 am - 12 pm | Assembly-free analysis (minhashing, etc.) <br> (Titus Brown) | 
+| **Time**       | **Activity**        |  
+|:-------------:|:-------------:|  
+| 9 am - 12 pm | Assembly-free analysis <br> (Titus Brown) |  
 | 12 – 2 pm | Lunch |  
 | 2 - 5 pm | Functional annotation <br> (Mike Lee / Taylor Reiter) |  
 | 5 – 7 pm | Dinner  |  
@@ -144,9 +145,9 @@ You will need to bring a laptop to actively participate in this course. Please s
 #### <a name="28"></a> Thursday, 28 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9 am - 12 pm | Strain-level analysis <br> (Todd Treangan / Titus Brown) |  
+| 9 am - 12 pm | Strain-level analysis <br> (Todd Treangan / Mike Nute / Titus Brown) |  
 | 12 – 2 pm | Lunch  |  
-| 2 - 5 pm | Statistics with metagenomic data <br> (Amy Willis) |  
+| 2 - 5 pm | Statistics with metagenomics data <br> (Amy Willis) |  
 | 5 – 7 pm | Dinner  |  
 | 7 - 10 pm | Curtis Huttenhower |  
 
@@ -154,7 +155,8 @@ You will need to bring a laptop to actively participate in this course. Please s
 #### <a name="29"></a> Friday, 29 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9 am - 12 pm | Overview of phylogenetics and phylogenomics / GToTree <br> (Mike Lee) <br> Experimental design <br> (Mihai Pop) |  
+| 9 am - 10:30 am | Overview of phylogenetics and phylogenomics / Phylogenomics with [GToTree](https://github.com/AstrobioMike/GToTree/wiki) <br> (Mike Lee) |
+| 10:30 am - 12 pm | Experimental design <br> (Mihai Pop) |  
 | 12 – 2 pm | Lunch  |  
 | 2 - 5 pm | Wrap-up / summary |  
 | 5 – 7 pm | Dinner  |  
