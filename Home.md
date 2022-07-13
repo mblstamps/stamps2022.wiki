@@ -41,7 +41,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 * [Ben Callahan](https://callahanlab.cvm.ncsu.edu/), North Carolina State University
 * [Curtis Huttenhower](http://huttenhower.sph.harvard.edu/), Harvard University
 * [Mike Lee](https://astrobiomike.github.io/research/), NASA Ames Research Center  
-* [Todd Treangen](https://profiles.rice.edu/faculty/todd-treangen), Rice University
+* [Todd Treangen](http://www.treangenlab.com/), Rice University
 * [Amy Willis](http://statisticaldiversitylab.com/), University of Washington  
 
 ## Workshop TAs
