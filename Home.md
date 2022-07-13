@@ -118,7 +118,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 #### <a name="25"></a> Monday, 25 July
 | **Time**       | **Activity**        |  
 |:-------------:|:-------------:|  
-| 9 am - 12 pm | Metagenomic sequencing and sequencing quality <br> (Todd Treangan) |  
+| 9 am - 12 pm | Metagenomic sequencing and sequencing quality <br> (Todd Treangen) |  
 | 12 – 2 pm | Lunch  |  
 | 2 - 4 pm | Assembly and binning <br> (Taylor Reiter) |
 | 4 - 5 pm | Annotation <br> (Mihai Pop) |  
@@ -145,7 +145,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 #### <a name="28"></a> Thursday, 28 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9 am - 12 pm | Strain-level analysis <br> (Todd Treangan / Mike Nute / Titus Brown) |  
+| 9 am - 12 pm | Strain-level analysis <br> (Todd Treangen / Mike Nute / Titus Brown) |  
 | 12 – 2 pm | Lunch  |  
 | 2 - 5 pm | Statistics with metagenomics data <br> (Amy Willis) |  
 | 5 – 7 pm | Dinner  |  
