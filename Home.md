@@ -139,7 +139,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 | 12 – 2 pm | Lunch |  
 | 2 - 5 pm | Functional annotation <br> (Mike Lee / Taylor Reiter) |  
 | 5 – 7 pm | Dinner  |  
-| 7 - 10 pm | Attendee lightning talks <br> Open lab |  
+| 7 - 10 pm | Curtis Huttenhower |  
 
 
 #### <a name="28"></a> Thursday, 28 July
@@ -149,7 +149,8 @@ You will need to bring a laptop to actively participate in this course. Please s
 | 12 – 2 pm | Lunch  |  
 | 2 - 5 pm | Statistics with metagenomics data <br> (Amy Willis) |  
 | 5 – 7 pm | Dinner  |  
-| 7 - 10 pm | Curtis Huttenhower |  
+| 7 - 10 pm | Attendee lightning talks <br> Open lab |  
+
 
 
 #### <a name="29"></a> Friday, 29 July
