@@ -69,9 +69,8 @@ You will need to bring a laptop to actively participate in this course. Please s
 
 ## Schedule
 
-<!--
-> All activities are in XXX (the "Candlestick room") unless otherwise noted. All times in EDT (UTC-4).
--->
+
+> All activities are in Candle House room 104/105 unless otherwise noted. All times in EDT (UTC-4).
 
 > "Open Lab" periods are times to practice something we've covered, work on your own things, talk with other folks, ask specific questions about data you may have, etc. Basically anything you'd like to do with the time 🙂 
 
