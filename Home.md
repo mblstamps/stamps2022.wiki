@@ -80,7 +80,8 @@ You will need to bring a laptop to actively participate in this course. Please s
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
 | All day | **Arrival day!**  |  
-| 7 - 9 pm | Evening welcome reception |
+| 5 - 7 pm | Dinner in Swope (Swope is our regular meal location, and dinner hours are 5:00-7:30pm)
+| 7 - 9 pm | Evening welcome reception at Loeb Quad |
 
 
 #### <a name="22"></a> Friday, 22 July
