@@ -89,10 +89,9 @@ You will need to bring a laptop to actively participate in this course. Please s
 |:-------------:|:-------------:|
 | 9 am – 12 pm | Orientation/Introductions <br> (Mihai Pop) <br> Sequencing and sequence quality (long vs short, paired-end merging for amplicon) <br> (Mihai Pop/Ben Callahan) |  
 | 12 – 2 pm | Lunch  |  
-| 2 – 4 pm | Accessing our cloud computers and a [Unix Crash Course](https://astrobiomike.github.io/unix/unix-intro) <br> (Mike Lee)  |  
-| 4 - 5 pm | Getting started with R <br> (Tracy Teal) |
+| 2 – 5 pm | Accessing our cloud computers and a [Unix Crash Course](https://astrobiomike.github.io/unix/unix-intro) <br> (Mike Lee)  |  
 | 5 – 7 pm | Dinner  |  
-| 7 - 10 pm | Making sure folks are set up for the course (cloud/Unix/R installation) <br> Cloud/sequencing exercises (TAs) <br> How to give a lightning talk <br> (Tracy Teal) |
+| 7 - 10 pm | Getting started with R <br> (Tracy Teal) <br> How to give a lightning talk <br> (Tracy Teal) |
 
 
 #### <a name="23"></a> Saturday, 23 July
