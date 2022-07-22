@@ -49,7 +49,7 @@ Links to accessing our cloud computers can be found on this page: https://hackmd
 * [Amy Willis](http://statisticaldiversitylab.com/), University of Washington  
 
 ## Workshop TAs
-* David Clausen
+* [David Clausen](https://github.com/ailurophilia)
 * [Mike Nute](https://github.com/MGNute)
 * [Tessa Pierce](https://github.com/bluegenes)
 * [Taylor Reiter](https://taylorreiter.github.io/aboutme/)
