@@ -100,7 +100,7 @@ Links to accessing our cloud computers can be found on this page: https://hackmd
 | 12 – 2 pm | Lunch  |  
 | 2 – 5 pm | [5 Things I wish I knew when getting into bioinformatics](https://astrobiomike.github.io/about/#five-things-i-wish-i-knew-when-i-started-getting-into-bioinformatics) <br> [Accessing our cloud computers](https://github.com/mblstamps/stamps2022/wiki#accessing-our-cloud-computers) <br> [A Unix Crash Course](https://astrobiomike.github.io/unix/unix-intro) <br> [An introduction to scripting in Unix](https://astrobiomike.github.io/unix/scripting) <br> (Mike Lee)  |  
 | 5 – 7 pm | Dinner  |  
-| 7 - 10 pm | Getting started with R <br> (Tracy Teal) <br> How to give a lightning talk <br> (Tracy Teal) |
+| 7 - 10 pm | [Getting started with R](https://datacarpentry.org/R-ecology-lesson/) <br> (Tracy Teal) |
 
 
 #### <a name="23"></a> Saturday, 23 July
@@ -111,7 +111,7 @@ Links to accessing our cloud computers can be found on this page: https://hackmd
 | 12 – 2 pm | Lunch  |  
 | 2 - 5 pm |  Long-read amplicon, positive and negative controls, decontam <br> (Ben Callahan) |
 | 5 – 7 pm | Dinner  |  
-| 7 - 10 pm | Attendee lightning talks <br> Open lab |
+| 7 - 10 pm | How to give a lightning talk <br> (Tracy Teal) <br> Attendee lightning talks <br> Open lab |
 
 
 #### <a name="24"></a> Sunday, 24 July
