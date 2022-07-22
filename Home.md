@@ -88,7 +88,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 #### <a name="22"></a> Friday, 22 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9 am – 12 pm | Orientation/Introductions <br> (Tracy Teal) <br> [Sequencing Type and Sequence Quality](https://github.com/mblstamps/stamps2022/files/9167864/STAMPS22_Sequencing.pdf) <br> (Ben Callahan) |  
+| 9 am – 12 pm | Orientation/Introductions <br> (Tracy Teal) <br> [Sequencing Type and Sequence Quality](https://github.com/mblstamps/stamps2022/files/9167864/STAMPS22_Sequencing.pdf) <br> (Ben Callahan) <br> [assembly exercise (Titus Brown)](https://hackmd.io/kh9c-wxtRAWRaE4HvugR0g?view) |
 | 12 – 2 pm | Lunch  |  
 | 2 – 5 pm | Accessing our cloud computers and a [Unix Crash Course](https://astrobiomike.github.io/unix/unix-intro) <br> (Mike Lee)  |  
 | 5 – 7 pm | Dinner  |  
