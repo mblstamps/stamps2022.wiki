@@ -75,6 +75,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 
 > "Open Lab" periods are times to practice something we've covered, work on your own things, talk with other folks, ask specific questions about data you may have, etc. Basically anything you'd like to do with the time 🙂 
 
+> There will be 20-minute breaks in the middle of each 3-hour block 👍 
 
 #### <a name="21"></a> Thursday, 21 July
 | **Time**       | **Activity**        |
