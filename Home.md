@@ -93,7 +93,7 @@ Links to accessing our cloud computers can be found on this page: https://hackmd
 |:-------------:|:-------------:|
 | 9 am – 12 pm | [Orientation/Introductions](https://docs.google.com/presentation/d/15YFvGkg9oJ9Pflx0f0VDTqaLKeMrqJgrBDYRj49PrzA/edit#slide=id.p) <br> (Tracy Teal) <br> [Sequencing Type and Sequence Quality](https://github.com/mblstamps/stamps2022/files/9167864/STAMPS22_Sequencing.pdf) <br> (Ben Callahan) <br> [assembly exercise (Titus Brown)](https://hackmd.io/kh9c-wxtRAWRaE4HvugR0g?view) |
 | 12 – 2 pm | Lunch  |  
-| 2 – 5 pm | Accessing our cloud computers and a [Unix Crash Course](https://astrobiomike.github.io/unix/unix-intro) <br> (Mike Lee)  |  
+| 2 – 5 pm | [5 Things I wish I knew when getting into bioinformatics](https://astrobiomike.github.io/about/#five-things-i-wish-i-knew-when-i-started-getting-into-bioinformatics) <br> [Accessing our cloud computers](https://github.com/mblstamps/stamps2022/wiki#accessing-our-cloud-computers) <br> [A Unix Crash Course](https://astrobiomike.github.io/unix/unix-intro) <br> (Mike Lee)  |  
 | 5 – 7 pm | Dinner  |  
 | 7 - 10 pm | Getting started with R <br> (Tracy Teal) <br> How to give a lightning talk <br> (Tracy Teal) |
 
