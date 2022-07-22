@@ -78,7 +78,12 @@ Links to accessing our cloud computers can be found on this page: https://hackmd
 
 > "Open Lab" periods are times to practice something we've covered, work on your own things, talk with other folks, ask specific questions about data you may have, etc. Basically anything you'd like to do with the time 🙂 
 
+> **Breaks**  
 > There will be 20-minute breaks in the middle of each 3-hour block 👍 
+> - Morning session break will be 10:20–10:40
+> - Afternoon session break will be 3:20–3:40
+> - Evening break (if we're all together) will be 8:20-8:40
+
 
 #### <a name="21"></a> Thursday, 21 July
 | **Time**       | **Activity**        |
@@ -93,7 +98,7 @@ Links to accessing our cloud computers can be found on this page: https://hackmd
 |:-------------:|:-------------:|
 | 9 am – 12 pm | [Orientation/Introductions](https://docs.google.com/presentation/d/15YFvGkg9oJ9Pflx0f0VDTqaLKeMrqJgrBDYRj49PrzA/edit#slide=id.p) <br> (Tracy Teal) <br> [Sequencing Type and Sequence Quality](https://github.com/mblstamps/stamps2022/files/9167864/STAMPS22_Sequencing.pdf) <br> (Ben Callahan) <br> [assembly exercise (Titus Brown)](https://hackmd.io/kh9c-wxtRAWRaE4HvugR0g?view) |
 | 12 – 2 pm | Lunch  |  
-| 2 – 5 pm | [5 Things I wish I knew when getting into bioinformatics](https://astrobiomike.github.io/about/#five-things-i-wish-i-knew-when-i-started-getting-into-bioinformatics) <br> [Accessing our cloud computers](https://github.com/mblstamps/stamps2022/wiki#accessing-our-cloud-computers) <br> [A Unix Crash Course](https://astrobiomike.github.io/unix/unix-intro) <br> (Mike Lee)  |  
+| 2 – 5 pm | [5 Things I wish I knew when getting into bioinformatics](https://astrobiomike.github.io/about/#five-things-i-wish-i-knew-when-i-started-getting-into-bioinformatics) <br> [Accessing our cloud computers](https://github.com/mblstamps/stamps2022/wiki#accessing-our-cloud-computers) <br> [A Unix Crash Course](https://astrobiomike.github.io/unix/unix-intro) <br> [An introduction to scripting in Unix](https://astrobiomike.github.io/unix/scripting) <br> (Mike Lee)  |  
 | 5 – 7 pm | Dinner  |  
 | 7 - 10 pm | Getting started with R <br> (Tracy Teal) <br> How to give a lightning talk <br> (Tracy Teal) |
 
