@@ -109,7 +109,7 @@ Links to accessing our cloud computers can be found on this page: https://hackmd
 | 9 am - 10 am | Continuing getting started with R <br> (Tracy Teal) |
 | 10am - 12 pm | [OTUs and ASVs](https://github.com/mblstamps/stamps2022/files/9173753/STAMPS22_OTUsASVs.pdf) <br> DADA2 workflow <br> (Ben Callahan) | 
 | 12 – 2 pm | Lunch  |  
-| 2 - 5 pm |  [Long-read amplicon sequencing](https://github.com/mblstamps/stamps2022/files/9173756/STAMPS22_LRAS.pdf) <br> DADA2 lab <br> Contamination and decontam <br> (Ben Callahan) |
+| 2 - 5 pm |  [Long-read amplicon sequencing](https://github.com/mblstamps/stamps2022/files/9173756/STAMPS22_LRAS.pdf) <br> DADA2 lab: [Illumina paired-end 16S](https://github.com/mblstamps/stamps2022/wiki/DADA2-lab---Illumina-Paired-end-16S) <br> Contamination and decontam <br> (Ben Callahan) |
 | 5 – 7 pm | Dinner  |  
 | 7 - 10 pm | How to give a lightning talk <br> (Tracy Teal) <br> Attendee lightning talks <br> Open lab |
 
