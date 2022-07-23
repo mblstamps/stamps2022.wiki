@@ -107,7 +107,7 @@ Links to accessing our cloud computers can be found on this page: https://hackmd
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
 | 9 am - 10 am | Continuing getting started with R <br> (Tracy Teal) |
-| 10am - 12 pm | [OTUs and ASVs](https://github.com/mblstamps/stamps2022/files/9173753/STAMPS22_OTUsASVs.pdf) <br> DADA2 workflow <br> (Ben Callahan) | 
+| 10am - 12 pm | [OTUs and ASVs](https://github.com/mblstamps/stamps2022/files/9173753/STAMPS22_OTUsASVs.pdf) <br> DADA2 workflow: [Slides](https://figshare.com/ndownloader/files/36400869) and [Rmarkdown](https://figshare.com/ndownloader/files/36400872) <br> (Ben Callahan) | 
 | 12 – 2 pm | Lunch  |  
 | 2 - 5 pm |  [Long-read amplicon sequencing](https://github.com/mblstamps/stamps2022/files/9173756/STAMPS22_LRAS.pdf) <br> DADA2 lab: [Illumina paired-end 16S](https://github.com/mblstamps/stamps2022/wiki/DADA2-lab---Illumina-Paired-end-16S) or [Pacbio HiFi 16S](https://github.com/mblstamps/stamps2022/wiki/DADA2-lab---Pacbio-HiFi-16S)<br> [Contamination and decontam](https://github.com/mblstamps/stamps2022/files/9173806/STAMPS22_decontam.pdf) <br> (Ben Callahan) |
 | 5 – 7 pm | Dinner  |  
