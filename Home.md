@@ -117,7 +117,7 @@ Links to accessing our cloud computers can be found on this page: https://hackmd
 #### <a name="24"></a> Sunday, 24 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9 am - 12 pm | [Statistics Bootcamp](https://github.com/statdivlab/stamps2022/blob/main/Sunday-morning/statistics-bootcamp-2022.pdf) <br> (Amy Willis) |
+| 9 am - 12 pm | [Statistics Bootcamp](https://drive.google.com/file/d/1fAwwnvxWJZY3pWKtRbd4xkhY8Lu5R-pD/view) <br> (Amy Willis) |
 | 12 – 2 pm | Lunch  |  
 | 2 - 5 pm | Diversity, ordination, association, differential abundance <br> (Amy Willis) <br> [Labs](https://github.com/mblstamps/stamps2022/wiki/Statistics-Labs) |
 | 5 – 7 pm | Dinner  |  
