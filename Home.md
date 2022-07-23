@@ -120,7 +120,7 @@ Links to accessing our cloud computers can be found on this page: https://hackmd
 |:-------------:|:-------------:|
 | 9 am - 12 pm | Statistics Bootcamp <br> (Amy Willis) |
 | 12 – 2 pm | Lunch  |  
-| 2 - 5 pm | Diversity, ordination, association, differential abundance <br> (Amy Willis) |
+| 2 - 5 pm | Diversity, ordination, association, differential abundance <br> (Amy Willis) <br> [Labs](https://github.com/mblstamps/stamps2022/wiki/Statistics-Labs) |
 | 5 – 7 pm | Dinner  |  
 | 7 - 10 pm | Attendee lightning talks <br> Open lab |
 
