@@ -165,8 +165,8 @@ Links to accessing our cloud computers can be found on this page: https://hackmd
 #### <a name="29"></a> Friday, 29 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9 am - 10:30 am | Overview of phylogenetics and phylogenomics / Phylogenomics with [GToTree](https://github.com/AstrobioMike/GToTree/wiki) <br> (Mike Lee) |
-| 10:30 am - 12 pm | Experimental design <br> (Mihai Pop) |  
+| 9 am - 10:20 am | Overview of phylogenetics and phylogenomics / Phylogenomics with [GToTree](https://github.com/AstrobioMike/GToTree/wiki) <br> (Mike Lee) |
+| 10:40 am - 12 pm | Experimental design <br> (Mihai Pop) |  
 | 12 – 2 pm | Lunch  |  
 | 2 - 5 pm | Wrap-up / summary |  
 | 5 – 7 pm | Dinner  |  
