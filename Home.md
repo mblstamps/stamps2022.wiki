@@ -107,7 +107,7 @@ Links to accessing our cloud computers can be found on this page: https://hackmd
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
 | 9 am - 10 am | Continuing getting started with R <br> (Tracy Teal) |
-| 10am - 12 pm | [OTUs and ASVs](https://github.com/mblstamps/stamps2022/files/9173753/STAMPS22_OTUsASVs.pdf) (Ben Callahan) | 
+| 10am - 12 pm | [OTUs and ASVs](https://github.com/mblstamps/stamps2022/files/9173753/STAMPS22_OTUsASVs.pdf) <br> DADA2 workflow <br> (Ben Callahan) | 
 | 12 – 2 pm | Lunch  |  
 | 2 - 5 pm |  Long-read amplicon, positive and negative controls, decontam <br> (Ben Callahan) |
 | 5 – 7 pm | Dinner  |  
