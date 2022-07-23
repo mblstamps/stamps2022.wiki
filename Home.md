@@ -51,7 +51,7 @@ Links to accessing our cloud computers can be found on this page: https://hackmd
 ## Workshop TAs
 * [David Clausen](https://github.com/ailurophilia)
 * [Mike Nute](https://github.com/MGNute)
-* [Tessa Pierce](https://github.com/bluegenes)
+* [Tessa Pierce Ward](https://github.com/bluegenes)
 * [Taylor Reiter](https://taylorreiter.github.io/aboutme/)
 * [Sarah Teichman](https://github.com/svteichman)
 
