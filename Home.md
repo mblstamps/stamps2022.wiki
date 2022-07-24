@@ -111,7 +111,7 @@ Links to accessing our cloud computers can be found on this page: https://hackmd
 | 12 – 2 pm | Lunch  |  
 | 2 - 5 pm |  [Long-read amplicon sequencing](https://github.com/mblstamps/stamps2022/files/9173756/STAMPS22_LRAS.pdf) <br> DADA2 lab: [Illumina paired-end 16S](https://github.com/mblstamps/stamps2022/wiki/DADA2-lab---Illumina-Paired-end-16S) or [Pacbio HiFi 16S](https://github.com/mblstamps/stamps2022/wiki/DADA2-lab---Pacbio-HiFi-16S)<br> [Contamination and decontam](https://github.com/mblstamps/stamps2022/files/9173806/STAMPS22_decontam.pdf) <br> (Ben Callahan) |
 | 5 – 7 pm | Dinner  |  
-| 7 - 10 pm | How to give a lightning talk <br> (Tracy Teal) <br> Attendee lightning talks <br> Open lab |
+| 7 - 10 pm | [How to give a lightning talk](https://github.com/tracykteal/lightning-talks) <br> (Tracy Teal) <br> Attendee lightning talks <br> Open lab |
 
 
 #### <a name="24"></a> Sunday, 24 July
