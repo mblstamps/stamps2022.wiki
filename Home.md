@@ -117,9 +117,9 @@ Links to accessing our cloud computers can be found on this page: https://hackmd
 #### <a name="24"></a> Sunday, 24 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9 am - 12 pm | [Statistics Bootcamp](https://drive.google.com/file/d/1fAwwnvxWJZY3pWKtRbd4xkhY8Lu5R-pD/view) <br> [RadEmu Shiny App](https://github.com/mblstamps/stamps2022/wiki/RadEmu-Shiny-App) <br> (Amy Willis) |
+| 9 am - 12 pm | [Statistics Bootcamp](https://drive.google.com/file/d/1fAwwnvxWJZY3pWKtRbd4xkhY8Lu5R-pD/view)  <br> (Amy Willis) |
 | 12 – 2 pm | Lunch  |  
-| 2 - 5 pm | [Modeling Microbiome Data](https://drive.google.com/file/d/1BTdO79KIviSDjaMIb2WFzoXBKeBZANCq/view?usp=sharing) <br> (Amy Willis) <br> [Labs](https://github.com/mblstamps/stamps2022/wiki/Statistics-Labs) |
+| 2 - 5 pm | [Modeling Microbiome Data](https://drive.google.com/file/d/1BTdO79KIviSDjaMIb2WFzoXBKeBZANCq/view?usp=sharing) <br> [RadEmu Shiny App](https://github.com/mblstamps/stamps2022/wiki/RadEmu-Shiny-App) <br> (Amy Willis) <br> [Labs](https://github.com/mblstamps/stamps2022/wiki/Statistics-Labs) |
 | 5 – 7 pm | Dinner  |  
 | 7 - 10 pm | Statistics Day Spillover <br> Attendee lightning talks <br> Open lab |
 
