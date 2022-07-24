@@ -6,8 +6,8 @@ download.file("https://raw.githubusercontent.com/statdivlab/stamps2022/main/Sund
 corncob lab: <br>
 download.file("https://raw.githubusercontent.com/statdivlab/stamps2022/main/Sunday-afternoon/labs/corncob_tutorial/corncob_tutorial.R", "corncob-lab.R")
 
-diversity lab: <br>
-download.file("https://raw.githubusercontent.com/statdivlab/stamps2022/main/Sunday-afternoon/labs/diversity_lab/diversity-lab.R", "diversity-lab.R") 
-
 rad emu lab: <br>
 download.file("https://raw.githubusercontent.com/statdivlab/stamps2022/main/Sunday-afternoon/labs/rademu_lab/rademu_lab.R", "rad-emu-lab.R")
+
+diversity lab: <br>
+download.file("https://raw.githubusercontent.com/statdivlab/stamps2022/main/Sunday-afternoon/labs/diversity_lab/diversity-lab.R", "diversity-lab.R") 
