@@ -127,7 +127,7 @@ Links to accessing our cloud computers can be found on this page: https://hackmd
 #### <a name="25"></a> Monday, 25 July
 | **Time**       | **Activity**        |  
 |:-------------:|:-------------:|  
-| 9 am - 12 pm | [Metagenomic sequencing and sequencing quality](https://docs.google.com/presentation/d/1y57lgs7VC95MICrcjS7tfUA60_-Rqsdf6ishSba06mE/edit?usp=sharing) <br> (Todd Treangen) |  
+| 9 am - 12 pm | [Metagenomic sequencing and sequencing quality](https://docs.google.com/presentation/d/1y57lgs7VC95MICrcjS7tfUA60_-Rqsdf6ishSba06mE/edit?usp=sharing) <br> (Todd Treangen) <br> [QC Tutorial](https://gitlab.com/treangenlab/quality_control_tutorial) [Squeegee Tutorial](https://gitlab.com/treangenlab/squeegee/-/wikis/Squeegee-Tutorial) <br> [ONT QC](https://gitlab.com/treangenlab/quality_control_tutorial/-/blob/main/ont_qc.md)|  
 | 12 – 2 pm | Lunch  |  
 | 2 - 5 pm | [Assembly and binning](https://github.com/mblstamps/stamps2022/blob/main/assembly_and_binning/20220725_stamps2022_assembly_and_binning_small.pdf) <br> [Tutorial](https://github.com/mblstamps/stamps2022/blob/main/assembly_and_binning/tutorial_assembly_and_binning.md) <br> (Taylor Reiter) |
 | 5 – 7 pm | Dinner  |  
