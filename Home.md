@@ -129,7 +129,7 @@ Links to accessing our cloud computers can be found on this page: https://hackmd
 |:-------------:|:-------------:|  
 | 9 am - 12 pm | Metagenomic sequencing and sequencing quality <br> (Todd Treangen) |  
 | 12 – 2 pm | Lunch  |  
-| 2 - 5 pm | Assembly and binning <br> (Taylor Reiter) |
+| 2 - 5 pm | [Assembly and binning](https://github.com/mblstamps/stamps2022/blob/main/assembly_and_binning/20220725_stamps2022_assembly_and_binning_small.pdf) <br> [tutorial](https://github.com/mblstamps/stamps2022/blob/main/assembly_and_binning/tutorial_assembly_and_binning.md) <br> (Taylor Reiter) |
 | 5 – 7 pm | Dinner  |  
 | 7 - 10 pm | Attendee lightning talks <br> Open lab |  
 
