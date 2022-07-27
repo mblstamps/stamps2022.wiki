@@ -158,7 +158,7 @@ Links to accessing our cloud computers can be found on this page: https://hackmd
 | 12 – 3 pm | Lunch / Longer break for tour |  
 | 1 - 2 pm | MRC tour 1 |
 | 2 - 3 pm | MRC tour 2 |
-| 3 - 5 pm | Statistics with metagenomics data <br> (Amy Willis) |  
+| 3 - 5 pm | Statistics with metagenomics data <br> (Amy Willis) <br> [Labs](https://github.com/mblstamps/stamps2022/wiki/Statistics-Labs)|  
 | 5 – 7 pm | Dinner  |  
 | 7 - 10 pm | Attendee lightning talks <br> Open lab |  
 
