@@ -22,3 +22,15 @@ diversity lab: <br>
 ```
 download.file("https://raw.githubusercontent.com/statdivlab/stamps2022/main/Sunday-afternoon/labs/diversity_lab/diversity-lab.R", "diversity-lab.R") 
 ```
+
+happi lab: <br>
+
+```
+download.file("https://raw.githubusercontent.com/statdivlab/stamps2022/main/Thursday-afternoon/labs/happi_lab/happi_lab.R", "happi-lab.R") 
+```
+
+happi 16s lab: <br>
+
+```
+download.file("https://raw.githubusercontent.com/statdivlab/stamps2022/main/Thursday-afternoon/labs/happi_lab/happi_16s_lab.R", "happi-16s-lab.R") 
+```
