@@ -145,7 +145,7 @@ Links to accessing our cloud computers can be found on this page: https://hackmd
 |:-------------:|:-------------:|  
 | 9 am - 12 pm | Assembly-free analysis - [presentation](https://github.com/mblstamps/stamps2022/blob/main/kmers_and_sourmash/2022-stamps-assembly-free%20class.pdf) and [tutorial](https://hackmd.io/vYaK2UngTWSkKmcpQMP6NA?view) <br> (Titus Brown) |  
 | 12 – 2 pm | Lunch | 
-| 2 - 3 pm | Annotation <br> (Mihai Pop) |   
+| 2 - 3 pm | [Annotation](https://github.com/mblstamps/stamps2022/blob/main/functional_annotation/Taxonomic_and_Functional_Annotation.pdf) <br> (Mihai Pop) |   
 | 3 - 5 pm | [Functional annotation tutorial](https://github.com/mblstamps/stamps2022/blob/main/functional_annotation/functional_annotation.md) <br> (Taylor Reiter) |  
 | 5 – 7 pm | Dinner  |  
 | 7 - 10 pm | Curtis Huttenhower |  
