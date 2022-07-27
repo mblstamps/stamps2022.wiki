@@ -143,7 +143,7 @@ Links to accessing our cloud computers can be found on this page: https://hackmd
 #### <a name="27"></a> Wednesday, 27 July
 | **Time**       | **Activity**        |  
 |:-------------:|:-------------:|  
-| 9 am - 12 pm | Assembly-free analysis <br> (Titus Brown) |  
+| 9 am - 12 pm | [Assembly-free analysis](https://hackmd.io/vYaK2UngTWSkKmcpQMP6NA?view) <br> (Titus Brown) |  
 | 12 – 2 pm | Lunch | 
 | 2 - 3 pm | Annotation <br> (Mihai Pop) |   
 | 3 - 5 pm | Functional annotation <br> (Taylor Reiter) |  
