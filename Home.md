@@ -155,8 +155,8 @@ Links to accessing our cloud computers can be found on this page: https://hackmd
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
 | 9 am - 12 pm | Strain-level analysis <br> (Todd Treangen / Mike Nute / Titus Brown) |  
-| 12 – 2 pm | Lunch  |  
-| 2 - 5 pm | Statistics with metagenomics data <br> (Amy Willis) |  
+| 12 – 3 pm | Lunch / Longer break for tour |  
+| 3 - 5 pm | Statistics with metagenomics data <br> (Amy Willis) |  
 | 5 – 7 pm | Dinner  |  
 | 7 - 10 pm | Attendee lightning talks <br> Open lab |  
 
