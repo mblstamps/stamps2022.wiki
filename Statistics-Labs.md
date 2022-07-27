@@ -23,7 +23,7 @@ diversity lab: <br>
 download.file("https://raw.githubusercontent.com/statdivlab/stamps2022/main/Sunday-afternoon/labs/diversity_lab/diversity-lab.R", "diversity-lab.R") 
 ```
 
-happi lab: <br>
+happi shotgun lab: <br>
 
 ```
 download.file("https://raw.githubusercontent.com/statdivlab/stamps2022/main/Thursday-afternoon/labs/happi_lab/happi_lab.R", "happi-lab.R") 
