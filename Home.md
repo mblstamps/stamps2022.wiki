@@ -172,9 +172,9 @@ Links to accessing our cloud computers can be found on this page: https://hackmd
 | 11:20 am - 12 pm | Experimental design <br> (Mihai Pop) |  
 | 12 – 2 pm | Lunch  |  
 | 2 - 5 pm | Wrap-up / summary |  
-| 5 – 7 pm | Dinner  |  
-| 8 - 9 pm | Friday Evening Lecture: Carrie Harwood "50 Years of Microbial Diversity: What a Ride!"
-| 9 - 10 pm | Graduation |  
+| 5 – 7 pm | Dinner  | 
+| 7 - 7:30 pm | Graduation ceremony | 
+| 8 - 9 pm | Friday Evening Lecture: Carrie Harwood "50 Years of Microbial Diversity: What a Ride!" 
 
 
 #### <a name="30"></a> Saturday, 30 July
