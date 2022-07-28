@@ -40,3 +40,9 @@ tinyvamp lab: <br>
 ```
 download.file("https://raw.githubusercontent.com/statdivlab/stamps2022/main/Thursday-afternoon/labs/tinyvamp/tinyvamp-costea-lab.R", "tinyvamp-costea-lab.R")
 ```
+
+gene tree lab: <br>
+
+```
+download.file("https://raw.githubusercontent.com/statdivlab/stamps2022/main/Friday-morning/labs/gene_tree_lab/gene_tree_lab.R", "gene-tree-lab.R"
+```
