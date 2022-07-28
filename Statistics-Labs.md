@@ -34,3 +34,9 @@ happi 16s lab: <br>
 ```
 download.file("https://raw.githubusercontent.com/statdivlab/stamps2022/main/Thursday-afternoon/labs/happi_lab/happi_16s_lab.R", "happi-16s-lab.R") 
 ```
+
+tinyvamp lab: <br>
+
+```
+download.file("https://raw.githubusercontent.com/statdivlab/stamps2022/main/Thursday-afternoon/labs/tinyvamp/tinyvamp-costea-lab.R", "tinyvamp-costea-lab.R")
+```
