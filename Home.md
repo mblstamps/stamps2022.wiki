@@ -154,7 +154,7 @@ Links to accessing our cloud computers can be found on this page: https://hackmd
 #### <a name="28"></a> Thursday, 28 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9 am - 12 pm | Strain-level analysis <br> (Todd Treangen / Mike Nute / Titus Brown) <br> [Bespoke Strain-level Analysis](https://www.dropbox.com/s/9p76z1jqdcl8erw/Bespoke_StrainLevel_Comparative_Genomics_2022_0722.pdf)|  
+| 9 am - 12 pm | Strain-level analysis <br> (Todd Treangen / Mike Nute / Titus Brown) <br> [Bespoke Strain-level Analysis](https://www.dropbox.com/s/9p76z1jqdcl8erw/Bespoke_StrainLevel_Comparative_Genomics_2022_0722.pdf) <br> [Strain-level analysis with ParSNP](https://github.com/mblstamps/stamps2022/blob/main/strain-level-analysis/strain-level-analysis-with-ParSNP.md) |  
 | 12 – 3 pm | Lunch / Longer break for tour |  
 | 1 - 2 pm | MRC tour 1 |
 | 2 - 3 pm | MRC tour 2 |
