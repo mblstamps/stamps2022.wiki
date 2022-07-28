@@ -44,5 +44,5 @@ download.file("https://raw.githubusercontent.com/statdivlab/stamps2022/main/Thur
 gene tree lab: <br>
 
 ```
-download.file("https://raw.githubusercontent.com/statdivlab/stamps2022/main/Friday-morning/labs/gene_tree_lab/gene_tree_lab.R", "gene-tree-lab.R"
+download.file("https://raw.githubusercontent.com/statdivlab/stamps2022/main/Friday-morning/labs/gene_tree_lab/gene_tree_lab.R", "gene-tree-lab.R")
 ```
