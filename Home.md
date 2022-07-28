@@ -171,7 +171,7 @@ Links to accessing our cloud computers can be found on this page: https://hackmd
 | 10:40 am - 11:20 pm | Phylogenomics with [GToTree](https://github.com/AstrobioMike/GToTree/wiki) <br> (Mike Lee) <br> Gene-tree exploration lab <br> (Sarah Teichman) |
 | 11:20 am - 12 pm | Experimental design <br> (Mihai Pop) |  
 | 12 – 2 pm | Lunch  |  
-| 2 - 5 pm | Wrap-up / summary |  
+| 2 - 5 pm | Wrap-up / summary <br> [High-level review of amplicon sequencing and metagenomics](https://astrobiomike.github.io/misc/amplicon_and_metagen) <br> (Mike Lee) <br> Attendee lightning talks |
 | 5 – 7 pm | Dinner  | 
 | 7 - 7:30 pm | Graduation ceremony | 
 | 8 - 9 pm | Friday Evening Lecture: Carrie Harwood "50 Years of Microbial Diversity: What a Ride!" 
