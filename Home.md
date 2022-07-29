@@ -173,7 +173,7 @@ Links to accessing our cloud computers can be found on this page: https://hackmd
 | 12 – 2 pm | Lunch  |  
 | 2 - 5 pm | Attendee lightning talks <br> [High-level review of amplicon sequencing and metagenomics](https://astrobiomike.github.io/misc/amplicon_and_metagen) <br> (Mike Lee) <br> Wrap-up / summary <br> (Mihai Pop / all) |
 | 5 – 7 pm | Dinner  | 
-| 7 - 7:30 pm | Graduation ceremony | 
+| 7 - 7:30 pm | Graduation ceremony <br> **(in the Loeb tent area where we've been hanging out!)** | 
 | 8 - 9 pm | Friday Evening Lecture: Carrie Harwood "50 Years of Microbial Diversity: What a Ride!" 
 
 
