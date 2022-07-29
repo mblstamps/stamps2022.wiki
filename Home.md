@@ -167,7 +167,7 @@ Links to accessing our cloud computers can be found on this page: https://hackmd
 #### <a name="29"></a> Friday, 29 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9 am - 10:20 am | [An introduction to phylogenetics and phylogenomics](https://github.com/mblstamps/stamps2022/raw/main/phylogenetics-phylogenomics/Lee-phylogenomics-intro.pdf) <br> (Mike Lee) <br> [Gene-tree exploration](https://github.com/statdivlab/stamps2022/blob/main/Friday-morning/GeneTreeSlides.pdf) <br> (Sarah Teichman) <br> Important considerations of multiple sequence alignment <br> (Mike Nute) |
+| 9 am - 10:20 am | [An introduction to phylogenetics and phylogenomics](https://github.com/mblstamps/stamps2022/raw/main/phylogenetics-phylogenomics/Lee-phylogenomics-intro.pdf) <br> (Mike Lee) <br> [Gene-tree exploration](https://github.com/statdivlab/stamps2022/blob/main/Friday-morning/GeneTreeSlides.pdf) <br> (Sarah Teichman) <br> [Important considerations of multiple sequence alignment](https://github.com/mblstamps/stamps2022/blob/main/phylogenetics-phylogenomics/Multiple_Sequence_Alignment_20220729.pdf) <br> (Mike Nute) |
 | 10:40 am - 11:20 pm | [Phylogenomics with GToTree](https://hackmd.io/@astrobiomike/STAMPS-2022-GToTree) <br> (Mike Lee) <br> Gene-tree exploration [lab](https://github.com/mblstamps/stamps2022/wiki/Statistics-Labs) <br> (Sarah Teichman) |
 | 11:20 am - 12 pm | Experimental design <br> (Mihai Pop) |  
 | 12 – 2 pm | Lunch  |  
