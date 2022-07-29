@@ -167,7 +167,7 @@ Links to accessing our cloud computers can be found on this page: https://hackmd
 #### <a name="29"></a> Friday, 29 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9 am - 10:20 am | Overview of phylogenetics and phylogenomics <br> (Mike Lee) <br> Gene-tree exploration <br> (Sarah Teichman) <br> Important considerations of multiple sequence alignment <br> (Mike Nute) |
+| 9 am - 10:20 am | Overview of phylogenetics and phylogenomics <br> (Mike Lee) <br> [Gene-tree exploration](https://github.com/statdivlab/stamps2022/blob/main/Friday-morning/GeneTreeSlides.pdf) <br> (Sarah Teichman) <br> Important considerations of multiple sequence alignment <br> (Mike Nute) |
 | 10:40 am - 11:20 pm | Phylogenomics with [GToTree](https://github.com/AstrobioMike/GToTree/wiki) <br> (Mike Lee) <br> Gene-tree exploration lab <br> (Sarah Teichman) |
 | 11:20 am - 12 pm | Experimental design <br> (Mihai Pop) |  
 | 12 – 2 pm | Lunch  |  
