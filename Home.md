@@ -171,7 +171,7 @@ Links to accessing our cloud computers can be found on this page: https://hackmd
 | 10:40 am - 11:20 pm | [Phylogenomics with GToTree](https://hackmd.io/@astrobiomike/STAMPS-2022-GToTree) <br> (Mike Lee) <br>  |
 | 11:20 am - 12 pm | [Experimental design](https://github.com/mblstamps/stamps2022/blob/main/Experimental%20design.pdf) <br> (Mihai Pop) |  
 | 12 – 2 pm | Lunch  |  
-| 2 - 5 pm | Attendee lightning talks <br> [High-level review of amplicon sequencing and metagenomics](https://astrobiomike.github.io/misc/amplicon_and_metagen) <br> (Mike Lee) <br> Wrap-up / summary <br> (Mihai Pop / all) |
+| 2 - 5 pm | Attendee lightning talks <br> [High-level review of amplicon sequencing and metagenomics](https://astrobiomike.github.io/misc/amplicon_and_metagen) <br> (Mike Lee) <br> Wrap-up / summary <br> (Mihai Pop / all) <br> Open lab |
 | 5 – 7 pm | Dinner  | 
 | 7 - 7:30 pm | Graduation ceremony <br> **(in the Loeb tent area where we've been hanging out!)** | 
 | 8 - 9 pm | Friday Evening Lecture: Carrie Harwood "50 Years of Microbial Diversity: What a Ride!" 
